@@ -1,0 +1,64 @@
+country,column_in_dataset,variable,role,series_id,source,transformation,sample,downloaded
+canada,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTCAM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+canada,RealbroadEER,Real broad effective exchange rate,Endogenous,RBCABIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+canada,ShorttermIR,Short-term interest rate,Endogenous,IR3TCP01CAM156N,FRED (OECD MEI),"3-month commercial/corporate paper rate, percent",1995-01 to 2024-03,August 2024
+canada,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+canada,CPIinflationrate,CPI inflation,Endogenous,CANCPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+canada,logEPU,Economic policy uncertainty,Exogenous,CANEPUINDXM,FRED / policyuncertainty.com,Base-10 logarithm of the Canada EPU index,1995-01 to 2024-03,August 2024
+canada,GPRC,Geopolitical risk (country),Exogenous,GPRC_CAN,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+canada,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+canada,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024
+usa,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTUSM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+usa,RealbroadEER,Real broad effective exchange rate,Endogenous,RBUSBIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+usa,ShorttermIR,Short-term interest rate,Endogenous,IR3TIB01USM156N,FRED (OECD MEI),"3-month interbank rate, percent",1995-01 to 2024-03,August 2024
+usa,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+usa,CPIinflationrate,CPI inflation,Endogenous,USACPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+usa,logEPU,Economic policy uncertainty,Exogenous,USEPUNEWSINDXM,FRED / policyuncertainty.com,Base-10 logarithm of the US news-based EPU index,1995-01 to 2024-03,August 2024
+usa,GPRC,Geopolitical risk (country),Exogenous,GPRC_USA,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+usa,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+usa,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024
+france,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTFRM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+france,RealbroadEER,Real broad effective exchange rate,Endogenous,RBFRBIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+france,ShorttermIR,Short-term interest rate,Endogenous,IR3TIB01FRM156N,FRED (OECD MEI),"3-month interbank rate, percent",1995-01 to 2024-03,August 2024
+france,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+france,CPIinflationrate,CPI inflation,Endogenous,FRACPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+france,logEPU,Economic policy uncertainty,Exogenous,France EPU index,policyuncertainty.com (Europe_Policy_Uncertainty_Data.xlsx),Base-10 logarithm of the France EPU index,1995-01 to 2024-03,August 2024
+france,GPRC,Geopolitical risk (country),Exogenous,GPRC_FRA,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+france,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+france,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024
+germany,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTDEM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+germany,RealbroadEER,Real broad effective exchange rate,Endogenous,RBDEBIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+germany,ShorttermIR,Short-term interest rate,Endogenous,IR3TIB01DEM156N,FRED (OECD MEI),"3-month interbank rate, percent",1995-01 to 2024-03,August 2024
+germany,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+germany,CPIinflationrate,CPI inflation,Endogenous,DEUCPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+germany,logEPU,Economic policy uncertainty,Exogenous,DEEPUINDXM,FRED / policyuncertainty.com,Base-10 logarithm of the Germany EPU index,1995-01 to 2024-03,August 2024
+germany,GPRC,Geopolitical risk (country),Exogenous,GPRC_DEU,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+germany,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+germany,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024
+japan,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTJPM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+japan,RealbroadEER,Real broad effective exchange rate,Endogenous,RBJPBIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+japan,ShorttermIR,Short-term interest rate,Endogenous,IRSTCI01JPM156N,FRED (OECD MEI),"Call money/interbank immediate rate, percent",1995-01 to 2024-03,August 2024
+japan,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+japan,CPIinflationrate,CPI inflation,Endogenous,JPNCPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+japan,logEPU,Economic policy uncertainty,Exogenous,Japan EPU index,policyuncertainty.com (Japan_Policy_Uncertainty_Data.xlsx),Base-10 logarithm of the Japan EPU index,1995-01 to 2024-03,August 2024
+japan,GPRC,Geopolitical risk (country),Exogenous,GPRC_JPN,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+japan,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+japan,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024
+uk,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTGBM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+uk,RealbroadEER,Real broad effective exchange rate,Endogenous,RBGBBIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+uk,ShorttermIR,Short-term interest rate,Endogenous,IR3TIB01GBM156N,FRED (OECD MEI),"3-month interbank rate, percent",1995-01 to 2024-03,August 2024
+uk,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+uk,CPIinflationrate,CPI inflation,Endogenous,GBRCPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+uk,logEPU,Economic policy uncertainty,Exogenous,EUEPUINDXM,FRED / policyuncertainty.com,Base-10 logarithm of the European EPU index (used for the UK),1995-01 to 2024-03,August 2024
+uk,GPRC,Geopolitical risk (country),Exogenous,GPRC_GBR,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+uk,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+uk,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024
+italy,Unemploymentrate,Unemployment rate,Endogenous,LRHUTTTTITM156N,FRED (OECD Infra-Annual Labour Statistics),"Level, percent, not seasonally adjusted",1995-01 to 2024-03,August 2024
+italy,RealbroadEER,Real broad effective exchange rate,Endogenous,RBITBIS,FRED (BIS),"Index (2020=100), CPI-based",1995-01 to 2024-03,August 2024
+italy,ShorttermIR,Short-term interest rate,Endogenous,IR3TIB01ITM156N,FRED (OECD MEI),"3-month interbank rate, percent",1995-01 to 2024-03,August 2024
+italy,OilpriceGlobalWTI,Oil price (WTI),Endogenous,POILWTIUSDM,FRED (IMF),"USD per barrel, monthly average",1995-01 to 2024-03,August 2024
+italy,CPIinflationrate,CPI inflation,Endogenous,ITACPIALLMINMEI,FRED (OECD MEI),Year-on-year percent change of the CPI index,1995-01 to 2024-03,August 2024
+italy,logEPU,Economic policy uncertainty,Exogenous,EUEPUINDXM,FRED / policyuncertainty.com,Base-10 logarithm of the European EPU index (used for Italy),1995-01 to 2024-03,August 2024
+italy,GPRC,Geopolitical risk (country),Exogenous,GPRC_ITA,matteoiacoviello.com/gpr.htm (data_gpr_export.xls),Level,1995-01 to 2024-03,August 2024
+italy,USEMV,US equity market volatility tracker,Exogenous,EMVOVERALLEMV,FRED / policyuncertainty.com,Level,1995-01 to 2024-03,August 2024
+italy,USMPU,US monetary policy uncertainty,Exogenous,US monetary policy uncertainty index,policyuncertainty.com (US_MPU_Monthly.xlsx),Level,1995-01 to 2024-03,August 2024

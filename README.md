@@ -88,6 +88,15 @@ Using G7 data, the study analyzes spillovers from uncertainty shocks to five cor
   - [`Input_dataset/`](https://github.com/ctanujit/Macrocasting/tree/main/code/Robustness_Analysis/Input_dataset)
   - [`Results/`](https://github.com/ctanujit/Macrocasting/tree/main/code/Robustness_Analysis/Results)
 
+#### 6) Supplementary Analyses
+- [`code/Supplementary_Analyses/`](https://github.com/ctanujit/Macrocasting/tree/main/code/Supplementary_Analyses): the additional analyses of the revised paper and its online supplement (Sections S9–S12). Its [`README.md`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/README.md) maps every new table to the script that produces it.
+- Scripts, in the order they are run:
+  1. [`ordering_and_pseudo_real_time_analysis.R`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/ordering_and_pseudo_real_time_analysis.R): ordering of the endogenous variables in SZBVARx and pseudo-real-time evaluation with publication lags (Tables S4–S7)
+  2. [`grid_search_only_hyperparameters.R`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/grid_search_only_hyperparameters.R) and [`summarise_grid_only_comparison.py`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/summarise_grid_only_comparison.py): SZBVARx with grid-search-only hyperparameters and the resulting model comparison (Tables S10–S11)
+  3. [`regularised_ml_dl_benchmarks.py`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/regularised_ml_dl_benchmarks.py) and [`summarise_regularised_benchmarks.py`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/summarise_regularised_benchmarks.py): regularised re-estimation of the machine-learning and deep-learning benchmarks (Table S9)
+- Environment: R with `tsDyn` for steps 1–2; Python 3.12 with [`requirements_supplementary_analyses.txt`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/requirements_supplementary_analyses.txt) for the Python scripts.
+- Input: [`inputs/paper_rmse_all_models.csv`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/inputs/paper_rmse_all_models.csv) (RMSEs of main-text Tables 5–11). Outputs used in the paper: [`results/`](https://github.com/ctanujit/Macrocasting/tree/main/code/Supplementary_Analyses/results), one subfolder per analysis.
+
 ---
 
 ## Data
@@ -102,6 +111,8 @@ Country-wise input data for G7 economies are organized under:
 - [`dataset/uk`](https://github.com/ctanujit/Macrocasting/tree/main/dataset/uk)
 - [`dataset/usa`](https://github.com/ctanujit/Macrocasting/tree/main/dataset/usa)
 
+The data dictionary [`dataset/data_dictionary.csv`](https://github.com/ctanujit/Macrocasting/blob/main/dataset/data_dictionary.csv) lists, for every country and column, the variable, its role (endogenous or exogenous), the source series identifier (FRED, policyuncertainty.com or the Caldara–Iacoviello GPR database), the transformation applied, the sample (1995-01 to 2024-03) and the download date (August 2024). All series are final-vintage data.
+
 ---
 
 ## Reproducibility Guidance
@@ -114,6 +125,7 @@ To reproduce the key empirical workflow:
 4. Run evaluation notebook in [`code/Performance_Evaluation`](https://github.com/ctanujit/Macrocasting/tree/main/code/Performance_Evaluation).
 5. Run robustness/statistical testing modules in [`code/Robustness_Analysis`](https://github.com/ctanujit/Macrocasting/tree/main/code/Robustness_Analysis).
 6. Run causality and nonlinear response scripts in [`code/Causality_Analysis`](https://github.com/ctanujit/Macrocasting/tree/main/code/Causality_Analysis).
+7. Run the supplementary analyses in [`code/Supplementary_Analyses`](https://github.com/ctanujit/Macrocasting/tree/main/code/Supplementary_Analyses) in the order given in its [`README.md`](https://github.com/ctanujit/Macrocasting/blob/main/code/Supplementary_Analyses/README.md): ordering and pseudo-real-time analysis (Tables S4–S7), grid-search-only hyperparameters (Tables S10–S11) and regularised machine-learning benchmarks (Table S9).
 
 ---
 

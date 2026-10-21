@@ -5,3 +5,8 @@
 .Rhistory
 .RData
 .Rapp.history
+
+# Python
+__pycache__/
+*.pyc
+.venv*/

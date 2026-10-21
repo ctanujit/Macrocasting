@@ -1,0 +1,12 @@
+ORDER: median rel. RMSE spread 0.029; 90th pct 0.154; max 0.519
+ORDER: SZBVARx beats VARx in 48 (paper ordering) of 70 cells; range over 120 orderings 47-49 (median 48)
+PRT: median % RMSE change vs benchmark -- SZ A 22.7, SZ B 4.0, SZ C 5.8; VX A 12.9, VX C 7.0
+PRT: SZBVARx < VARx in base 48, A 42, C 47 of 70; SZ-B < VX-C 48
+  H=12: base 23, A 24, C 24 of 35
+  H=24: base 25, A 18, C 23 of 35
+  Unemploymentrate   base  8, A  9, C  8 of 14
+  RealbroadEER       base  9, A 10, C 10 of 14
+  ShorttermIR        base 10, A 10, C 10 of 14
+  OilpriceGlobalWTI  base 13, A  6, C 12 of 14
+  CPIinflationrate   base  8, A  7, C  7 of 14
+Done.

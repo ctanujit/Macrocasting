@@ -1,0 +1,16 @@
+model,average_rank
+SZBVARx,3.76
+VARx,5.21
+TiDEx,7.04
+CatBoostx,7.33
+DTS_XGBx,7.94
+TVAR,8.11
+DTS_CBx,8.15
+NBEATSx,8.59
+BRNNx,8.7
+LGBMx,8.73
+XGBx,8.73
+NHITSx,9.14
+TSMIXERx,9.19
+VES,9.63
+TFTx,9.76
