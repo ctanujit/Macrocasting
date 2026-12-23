@@ -1,12 +1,15 @@
 # Macrocasting: Macroeconomic Forecasting for the G7 countries under Uncertainty Shocks
 
-[![Paper](https://img.shields.io/badge/arXiv-2510.23347-b31b1b.svg)](https://arxiv.org/abs/2510.23347)
+[![Paper](https://img.shields.io/badge/DOI-10.1016%2Fj.iref.2026.106021-blue.svg)](https://doi.org/10.1016/j.iref.2026.106021)
+[![Preprint](https://img.shields.io/badge/arXiv-2510.23347-b31b1b.svg)](https://arxiv.org/abs/2510.23347)
 [![Repository](https://img.shields.io/badge/GitHub-Macrocasting-black.svg)](https://github.com/ctanujit/Macrocasting)
 
 This repository contains the code, notebooks, and supporting resources for the paper:
 
-**“Macroeconomic Forecasting for the G7 countries under Uncertainty Shocks”**  
-**Authors:** Shovon Sengupta, Sunny Kumar Singh, Tanujit Chakraborty
+**“Uncertainty-augmented Bayesian VARs for macroeconomic forecasting: Evidence from the G7”**  
+**Authors:** Shovon Sengupta, Sunny Kumar Singh, Tanujit Chakraborty  
+**Published in:** *International Review of Economics & Finance*, Volume 112, December 2026, Article 106021. [https://doi.org/10.1016/j.iref.2026.106021](https://doi.org/10.1016/j.iref.2026.106021)  
+**Preprint:** an earlier version circulated as “Macroeconomic Forecasting for the G7 countries under Uncertainty Shocks”, [arXiv:2510.23347](https://arxiv.org/abs/2510.23347)
 
 ---
 
@@ -134,16 +137,21 @@ To reproduce the key empirical workflow:
 If you use this repository, please cite:
 
 ```bibtex
-@article{sengupta2025macroeconomic,
-  title   = {Macroeconomic Forecasting for the G7 countries under Uncertainty Shocks},
+@article{sengupta2026uncertainty,
+  title   = {Uncertainty-augmented {B}ayesian {VARs} for macroeconomic forecasting: Evidence from the {G7}},
   author  = {Sengupta, Shovon and Singh, Sunny Kumar and Chakraborty, Tanujit},
-  journal = {arXiv preprint arXiv:2510.23347},
-  year    = {2025},
-  url     = {https://arxiv.org/abs/2510.23347}
+  journal = {International Review of Economics \& Finance},
+  volume  = {112},
+  pages   = {106021},
+  year    = {2026},
+  issn    = {1059-0560},
+  doi     = {10.1016/j.iref.2026.106021},
+  url     = {https://doi.org/10.1016/j.iref.2026.106021}
 }
 ```
 
-Paper link: [https://arxiv.org/abs/2510.23347](https://arxiv.org/abs/2510.23347)
+Paper link: [https://doi.org/10.1016/j.iref.2026.106021](https://doi.org/10.1016/j.iref.2026.106021)  
+Preprint: [https://arxiv.org/abs/2510.23347](https://arxiv.org/abs/2510.23347)
 
 ---
 
