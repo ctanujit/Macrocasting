@@ -1,4 +1,4 @@
-# Macrocasting: Macroeconomic Forecasting for the G7 countries under Uncertainty Shocks
+# Uncertainty-augmented Bayesian VARs for macroeconomic forecasting: Evidence from the G7
 
 [![Paper](https://img.shields.io/badge/DOI-10.1016%2Fj.iref.2026.106021-blue.svg)](https://doi.org/10.1016/j.iref.2026.106021)
 [![Preprint](https://img.shields.io/badge/arXiv-2510.23347-b31b1b.svg)](https://arxiv.org/abs/2510.23347)
